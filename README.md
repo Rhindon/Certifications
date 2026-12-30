@@ -8,7 +8,7 @@ Of all the words printed on these pages, perhaps the one that means the most to 
 
 Allegedly, I have ADHD, but regardless of the explanation (and the other struggles paired with it), developing the self-discipline to see things through has been one of my greatest personal challenges. And there's a particular kind of disappointment that comes with repeatedly falling short of the promises you make to yourself. So, while these certificates may tell you what I've learned, they say little about what it cost me to earn them.
 
-This is more than a list of accomplishments. It highlights my personal growth as a man. This list doesn't define my worth as a human being, but it shows I put my words into action and saw it through. _Finished._
+This is more than a list of accomplishments. It highlights my personal growth as a man. This list doesn't define my worth as a human being, but it shows I put my words into action and followed through. _Finished._
 
 ---
 
@@ -22,7 +22,7 @@ This is more than a list of accomplishments. It highlights my personal growth as
 
 This course explored the responsibilities of a game producer throughout the video game development lifecycle, from initial concept to post-release support. Coursework included team composition, resource management, feature prioritization, production scheduling, risk mitigation, and quality assurance planning.
 
-The course had us conceive of an updated version of a classic video game. I chose _Paperboy_. For *Paperboy 2099: Floppy Edition*, I developed and later revised an 18-month production plan to meet a 14-month deadline while preserving three months of testing and avoiding crunch.
+One of our primary assignments was to reimagine a classic video game for modern audiences. I chose Paperboy. For *Paperboy 2099: Floppy Edition*, I developed and later revised an 18-month production plan to meet a 14-month deadline while preserving three months of testing and avoiding crunch.
 
 [View Certificate](AAA_Game_Producer_Certificate.pdf) · [Explore the Game Production Case Study](Game_Production/README.md)
 
