@@ -9,7 +9,7 @@
 
 [View Certificate](../AAA_Game_Producer_Certificate.pdf) · [Jump to the production schedules](#the-curve-ball)
 
-## My Experience
+### My Experience
 
 If there was one thing I learned early in my journey as an indie game developer, it was that I was naive. If I wanted to _lead_ a team, I needed to understand what went into making a game. I couldn't just bring ideas to the table and expect everyone else to do the work. So, when I saw this course advertised on social media, I jumped at it.
 
@@ -19,7 +19,7 @@ I learned pretty quickly — _after_ I had already paid for the course! — that
 
 I told Andy I was worried I was in over my head. He assured me I'd be okay, and he continued to encourage me even years after the course.
 
-### What kind of producer did I want to be?
+#### What kind of producer did I want to be?
 
 In my first assignment, I chose the role of internal producer. I wanted to work alongside the developers every day and give everyone a voice in how the game took shape, even when we couldn't use every idea.
 
@@ -27,27 +27,27 @@ Then came the self-assessment. I could picture an entire game and get people exc
 
 ---
 
-## Putting Theory into Practice
+### Putting Theory into Practice
 
-### Paperboy 2099: Floppy Edition
+#### Paperboy 2099: Floppy Edition
 
 How do you deliver the news in a post-apocalyptic neighborhood in the year 2099? On a floppy disk, of course!
 
 For the next five assignments, I took on the producer's role for a proposed mobile remake of the arcade game *Paperboy*. I wanted to keep the fun of making a delivery while dodging everything the neighborhood could throw at you. My twist was to let players draw their own route. The paperboy would follow it automatically, leaving the player free to aim and fire from a first-person perspective.
 
-### Building the team and planning the work
+#### Building the team and planning the work
 
 My [concept and staffing plan](https://docs.google.com/document/d/1FJdy_R1XpeF3DvyxHviSyH9G2hY63bs4IAJXVbeiCoo/edit) started with three designers. Two engineers and three artists would join them in the second month to prototype the mechanics and explore the look of the game. At its peak, the team would have 33 people across design, engineering, art, production, and quality assurance (QA).
 
 I set a milestone for the end of month nine. By then, the team would have a playable prototype with the core delivery mechanics and working art for the paperboy, enemies, and obstacles. The competitive features could wait.
 
-### How would we know a feature worked?
+#### How would we know a feature worked?
 
 “Let the player draw a route” sounds simple enough. What happens if the player turns around and goes right back down the same street?
 
 I broke player movement into user stories and wrote acceptance criteria the team could test. A route had to start and end at intersections. Players couldn't double back or retrace a street. I flagged the maximum route length as an open question because it depended on the proposed upgrade system.
 
-### The Curve Ball
+#### The Curve Ball
 
 Then I lost four months. Could I meet the new deadline, keep all three months of final testing, and still stick to my no-crunch policy?
 
