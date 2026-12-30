@@ -1,8 +1,15 @@
-## Foundational Skills for IT Professionals
+# MyComputerCareer
 
-**Institution:** MyComputerCareer  
-**Course:** Networking I  
-**Completed:** August 24, 2026
+## Information Technology Security and Administration
+
+**Institution:** [MyComputerCareer](https://www.mycomputercareer.edu/)  
+**Program Status:** In Progress | **Graduation:** February 2027  
+**Enrollment Date:** July 2026  
+**Program Duration:** 30 weeks
+
+The Information Technology Security and Administration (ITSA) program provides foundational and practical training across multiple disciplines within the IT industry. Through instructor-led coursework, independent study, and hands-on laboratory exercises, students develop the technical knowledge and problem-solving skills necessary to support, administer, and secure modern computing environments.
+
+---
 
 ### My Experience
 
