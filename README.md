@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Here is where I list some of the milestones in my continued education and personal development. Of all the words printed on these (digital) pieces of paper, perhaps the one that means the most to me is _completed_. I've never had much trouble getting excited about starting something. In fact, starting a project is something I'm very good at! _Finishing_ it? Well...that's been a lifelong struggle. Allegedly, I have ADHD, but regardless of the explanation (and the other strugles paired with it), developing the self-discipline to see things through has been one of my greatest personal challenges. And there's a particular kind of disappointment that comes with repeatedly falling short of the promises you make to yourself. So, while these certificates may tell you what I've learned, they say little about what it cost me to earn them.
+Some of the milestones in my continued education and personal development can be found here. Of all the words printed on these pages, perhaps the one that means the most to me is _completed_. I've never had much trouble getting excited about starting something; _getting started_ I'm very good at! _Finishing_ it? Well...that's been a lifelong struggle. Allegedly, I have ADHD, but regardless of the explanation (and the other struggles paired with it), developing the self-discipline to see things through has been one of my greatest personal challenges. And there's a particular kind of disappointment that comes with repeatedly falling short of the promises you make to yourself. So, while these certificates may tell you what I've learned, they say little about what it cost me to earn them.
 
 This is more than a list of accomplishments. It is a list that I hope highlights personal growth as a man. This list does not define my worth as a human being, but simply demonstrates that I have put action to my words and seen it through.
 
@@ -13,7 +13,7 @@ This is more than a list of accomplishments. It is a list that I hope highlights
 **Institution:** ELVTR  
 **Instructor:** [Andy Johnson](https://elvtr.com/blog/andy-johnson-interview)  
 **Completed:** July 16, 2021  
-**Duration:** Six weeks
+**Duration:** Six weeks  
 **Grade:** 98%
 
 For *Paperboy 2099: Floppy Edition*, I developed and later revised an 18-month production plan to meet a 14-month deadline while preserving three months of testing and avoiding crunch.
