@@ -30,8 +30,6 @@ For *Paperboy 2099: Floppy Edition*, I developed and later revised an 18-month p
 
 ### My Experience
 
-### My Experience
-
 Taking into account my career, life choices, and recent struggles, I enrolled at MyComputerCareer.com to take greater responsibility for my life and improve my situation.
 
 I am no stranger to computers and am more than adept at navigating a system or finding resources to solve a problem. But MCC's IT program opened my eyes to things I never knew about and clarified much of what I was only generally familiar with. It's been a mixture of "easy peasy" and "my brain just had a 404 error".
