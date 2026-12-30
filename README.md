@@ -20,31 +20,33 @@ This is more than a list of accomplishments. It highlights my personal growth as
 **Duration:** Six weeks  
 **Grade:** 98%
 
-For *Paperboy 2099: Floppy Edition*, I developed and later revised an 18-month production plan to meet a 14-month deadline while preserving three months of testing and avoiding crunch.
+This course explored the responsibilities of a game producer throughout the video game development lifecycle, from initial concept to post-release support. Coursework included team composition, resource management, feature prioritization, production scheduling, risk mitigation, and quality assurance planning.
+
+The course had us conceive of an updated version of a classic video game. I chose _Paperboy_. For *Paperboy 2099: Floppy Edition*, I developed and later revised an 18-month production plan to meet a 14-month deadline while preserving three months of testing and avoiding crunch.
 
 [View Certificate](AAA_Game_Producer_Certificate.pdf) · [Explore the Game Production Case Study](Game_Production/README.md)
 
 ---
 
-## Foundational Skills for IT Professionals
+## Information Technology Security and Administration
 
 **Institution:** MyComputerCareer  
-**Course:** Networking I  
-**Completed:** August 24, 2026
+**Program Status:** In Progress  
+**Certificate Earned:** Foundational Skills for IT Professionals (Networking I)  
+**Certificate Completion Date:** August 24, 2026
 
-As part of my ongoing education in IT Security and Administration, I have developed foundational skills in computer hardware, networking, operating systems, troubleshooting, cloud computing, and scripting.
+This program provides foundational and practical training in information technology, systems administration, networking, cloud computing, artificial intelligence, and cybersecurity through instructor-led coursework and hands-on laboratory exercises.
+
+### Courses
+
+- **Networking I** — Computer hardware, IT fundamentals, technical support, and troubleshooting.
+- **Computer and Security Essentials** — Artificial intelligence, prompt engineering, responsible AI usage, and automation.
+- **Operating Systems I** — Linux administration, file permissions, Bash scripting, Python, and PowerShell.
+- **Security I** — Enterprise networking, network infrastructure, configuration, security, and troubleshooting.
+- **Server I** — Microsoft Azure administration, identity management, virtual networking, cloud storage, and security.
+- **Networking and Security I** — Cybersecurity, risk management, threat mitigation, and secure system administration.
 
 [View Certificate](Net_Cert_8.27.2026.pdf) · [Explore My IT Education](MyComputerCareer/README.md)
-
-### Skills Developed
-
-- Computer Hardware and IT Foundations
-- Operating System Management and Networking
-- Secure Access and Network Diagnostics
-- Cloud Deployment and Automation
-- System Recovery and Software Troubleshooting
-
-[View Certificate](Net_Cert_8.27.2026.pdf)
 
 ---
 
