@@ -62,17 +62,13 @@ This program provides foundational and practical training in information technol
 
 ### GameDevHQ
 
-[Your reasons for pursuing further game development
-education, the skills you hope to acquire, and how
-you intend to apply them to your future projects.]
+[Content pending...]
 
 [Visit GameDevHQ](https://gamedevhq.com/)
 
 ### Course Creator 360
 
-[Your plans to develop educational content, your
-interest in teaching aspiring game developers,
-and your vision for your Construct 3 curriculum.]
+[Content pending...]
 
 [Visit Course Creator 360](https://coursecreator360.com/)
 
