@@ -2,9 +2,13 @@
 
 ## Introduction
 
-Some of the milestones in my continued education and personal development can be found here. Of all the words printed on these pages, perhaps the one that means the most to me is _completed_. I've never had much trouble getting excited about starting something; _getting started_ I'm very good at! _Finishing_ it? Well...that's been a lifelong struggle. Allegedly, I have ADHD, but regardless of the explanation (and the other struggles paired with it), developing the self-discipline to see things through has been one of my greatest personal challenges. And there's a particular kind of disappointment that comes with repeatedly falling short of the promises you make to yourself. So, while these certificates may tell you what I've learned, they say little about what it cost me to earn them.
+Some of the milestones in my continued education and personal development can be found here.
 
-This is more than a list of accomplishments. It is a list that I hope highlights personal growth as a man. This list does not define my worth as a human being, but simply demonstrates that I have put action to my words and seen it through.
+Of all the words printed on these pages, perhaps the one that means the most to me is _completed_. I've never had much trouble getting excited about starting something; _getting started_ I'm very good at! _Finishing_ it? Well...that's been a lifelong struggle.
+
+Allegedly, I have ADHD, but regardless of the explanation (and the other struggles paired with it), developing the self-discipline to see things through has been one of my greatest personal challenges. And there's a particular kind of disappointment that comes with repeatedly falling short of the promises you make to yourself. So, while these certificates may tell you what I've learned, they say little about what it cost me to earn them.
+
+This is more than a list of accomplishments. It highlights my personal growth as a man. This list doesn't define my worth as a human being, but it shows I put my words into action and saw it through. _Finished._
 
 ---
 
