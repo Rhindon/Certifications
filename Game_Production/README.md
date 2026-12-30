@@ -1,6 +1,6 @@
 # Game Production
 
-*Paperboy 2099: Floppy Edition* · A game production case study
+## *Paperboy 2099: Floppy Edition* · A game production case study
 
 **Institution:** ELVTR  
 **Instructor:** [Andy Johnson](https://elvtr.com/blog/andy-johnson-interview)  
