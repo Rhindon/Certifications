@@ -23,7 +23,7 @@ If there was one thing I learned early in my journey as an indie game developer,
 
 I learned early on - _after_ I had already paid for the course! - that it was geared toward college upperclassmen and industry pros who just wanted to shift their direction within the company. It was not intended for people like me - wide-eyed dreamers with no formal training in game production.
 
-I raised that very concern to Andy and he encouraged me - both during and years afterward - that I would be okay. His words rang true. Despite my lack of industry insight, I still passed the course with a 98%. Not bad for a guy who had no idea what he was doing!
+I raised that very concern to Andy, and he encouraged me - both during and years afterward - that I would be okay. His words rang true. Despite my lack of industry insight, I still passed the course with a 98%. Not bad for a guy who had no idea what he was doing!
 
 ### Skills Developed
 
@@ -38,6 +38,17 @@ I raised that very concern to Andy and he encouraged me - both during and years 
 - Post-Release Support and Content Planning
 
 [View Certificate](AAA_Game_Producer_Certificate.pdf)
+
+### Putting Theory into Practice
+
+[Explain the Paperboy project, your original production
+schedule, and the unexpected four-month reduction in
+development time. Discuss how you adjusted your plans
+while protecting your team from crunch.]
+
+- [Original Production Schedule](https://docs.google.com/spreadsheets/d/1lwuxS0oH9gicFGqWVvgLcrP_idc80qV0dJUvysPAL0w/edit)
+- [The Curve Ball – Written Proposal](https://docs.google.com/document/d/1kchObqhfrTL4LS7mgBlVXrFQ-w6aDSEif1B3sZ6GvAs/edit)
+- [Revised Production Schedule](https://docs.google.com/spreadsheets/d/14WhkQmKmjqHuukw7ekDd6xfesNH3jY5hGcWHReAcToI/edit)
 
 ---
 
