@@ -88,7 +88,7 @@ I also experimented with prompt engineering across multiple AI platforms, includ
 **Exam:** AI-901  
 **Date Earned:** October 3, 2026  
 
-[View Certification](Microsoft_Azure_AI_Fundamentals.pdf)
+[View Certification](../Microsoft_Azure_AI_Fundamentals.pdf)
 
 ---
 
@@ -177,4 +177,4 @@ This course builds upon my previous networking and systems administration course
 
 **Primary Focus:** Cybersecurity and Risk Management
 
-[View Certificate](Net_Cert_8.27.2026.pdf)
+[View Certificate](../Net_Cert_8.27.2026.pdf)
