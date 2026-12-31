@@ -88,7 +88,7 @@ I also experimented with prompt engineering across multiple AI platforms, includ
 **Exam:** AI-901  
 **Date Earned:** October 3, 2026  
 
-[View Certification](https://learn.microsoft.com/en-us/users/michaelmiller-1581/credentials/certification/azure-ai-fundamentals?tab=credentials-tab)
+[View Certification](Microsoft_Azure_AI_Fundamentals.pdg)
 
 ---
 
