@@ -17,7 +17,7 @@ Andy had over 25 years of industry experience, including work with The Pokémon 
 
 I learned pretty quickly — _after_ I had already paid for the course! — that it was geared toward college upperclassmen and industry pros looking to change roles. And here I was, a wide-eyed dreamer with no formal training in game production.
 
-I told Andy I was worried I was in over my head. He assured me I'd be okay, and he continued to encourage me even years after the course.
+I told Andy I was worried I was in over my head. He assured me I'd be okay, and he encouraged me as before, even years later when we briefly reconnected on LinkedIn.
 
 #### What kind of producer did I want to be?
 
