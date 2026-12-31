@@ -22,11 +22,11 @@ While these accomplishments don't define my worth as a human being, each complet
 
 ## Game Production
 
-**Institution:** ELVTR
-**Instructor:** [Andy Johnson](https://elvtr.com/blog/andy-johnson-interview)
-**Completed:** July 16, 2021
-**Duration:** Six weeks
-**Grade:** 98%
+**Institution:** ELVTR  
+**Instructor:** [Andy Johnson](https://elvtr.com/blog/andy-johnson-interview)  
+**Completed:** July 16, 2021  
+**Duration:** Six weeks  
+**Grade:** 98%  
 
 This course explored the responsibilities of a game producer throughout the video game development lifecycle, from initial concept to post-release support. Coursework included team composition, resource management, feature prioritization, production scheduling, risk mitigation, and quality assurance planning.
 
@@ -36,9 +36,9 @@ For *Paperboy 2099: Floppy Edition*, I developed an 18-month production plan and
 
 ### Certificate Earned
 
-**Game Production**
-**Issuing Organization:** ELVTR
-**Date Earned:** July 16, 2021
+**Game Production**  
+**Issuing Organization:** ELVTR  
+**Date Earned:** July 16, 2021  
 
 [View Certificate](AAA_Game_Producer_Certificate.pdf) · [Explore the Game Production Case Study](Game_Production/README.md)
 
@@ -46,11 +46,11 @@ For *Paperboy 2099: Floppy Edition*, I developed an 18-month production plan and
 
 ## Information Technology Security and Administration
 
-**Institution:** MyComputerCareer
-**Program Status:** In Progress
-**Enrollment Date:** July 2026
-**Anticipated Graduation:** February 2027
-**Program Duration:** 30 weeks
+**Institution:** MyComputerCareer  
+**Program Status:** In Progress  
+**Enrollment Date:** July 2026  
+**Anticipated Graduation:** February 2027  
+**Program Duration:** 30 weeks  
 
 This program provides foundational and practical training in information technology, systems administration, networking, cloud computing, artificial intelligence, and cybersecurity through instructor-led coursework, independent study, and hands-on laboratory exercises.
 
@@ -67,16 +67,16 @@ My education has also given me an opportunity to explore areas of computing that
 
 ### Certificates and Certifications Earned
 
-**Foundational Skills for IT Professionals**
-**Issuing Institution:** MyComputerCareer
-**Date Earned:** August 24, 2026
+**Foundational Skills for IT Professionals**  
+**Issuing Institution:** MyComputerCareer  
+**Date Earned:** August 24, 2026  
 
 [View Certificate](Net_Cert_8.27.2026.pdf)
 
-**Microsoft Certified: Azure AI Fundamentals**
-**Issuing Organization:** Microsoft
-**Exam:** AI-901
-**Date Earned:** October 3, 2026
+**Microsoft Certified: Azure AI Fundamentals**  
+**Issuing Organization:** Microsoft  
+**Exam:** AI-901  
+**Date Earned:** October 3, 2026  
 
 [View Certification](Microsoft_Azure_AI_Fundamentals.pdf)
 
@@ -92,7 +92,7 @@ My education has also given me an opportunity to explore areas of computing that
 
 Having spent the majority of my game development journey working with Construct 3, I would like to broaden my experience by learning additional development tools and programming languages.
 
-I've already taken my first steps toward learning Unity through GameDevHQ and intend to return to my studies, further develop my understanding of C#, and expand my ability to bring my exceedingly more ambitious and technical game concepts to life across different development environments.
+I've already taken my first steps toward learning Unity through GameDevHQ and intend to return to my studies, deepen my C# skills, and expand my ability to bring increasingly ambitious, technically demanding game concepts to life across different development environments.
 
 The progress I've made through MyComputerCareer has given me renewed confidence in my ability to pursue this next adventure with greater discipline, determination, and clarity.
 
@@ -110,7 +110,7 @@ Of course, I made no promises that it would be easy. I made sure they understood
 
 Those encounters got me thinking about something I could have benefited greatly from throughout my own journey (or perhaps I simply didn't know where to find it).
 
-*Structure.*
+*Structure.*  
 
 I wanted to provide aspiring game developers with accessible, self-paced lessons that didn't assume they already understood the various components that go into making a video game.
 
@@ -118,7 +118,7 @@ I've begun outlining a curriculum tentatively titled *Pixel Playground*, which w
 
 Beyond teaching the technical aspects of making a game, I want to encourage children to exercise their creativity, think critically, and discover that a failed attempt can sometimes lead to an even better idea.
 
-I also hope to give parents an opportunity to share in their children's creative endeavors and experience the excitement of watching something that once existed solely in their child's imagination come to life. Including a guided process to make their own video with provided resources!
+I also hope to give parents an opportunity to share in their children's creative endeavors and experience the excitement of watching something that once existed solely in their child's imagination come to life. The curriculum would guide students through the process of creating their very own video game using the resources provided!
 
 I intend to explore Course Creator 360 as a potential platform for hosting and delivering this curriculum.
 
