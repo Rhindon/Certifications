@@ -64,7 +64,7 @@ I figured a shorter schedule gave us _more_ reason to expect bugs. I proposed ke
 
 And yes, I put Friday pizza in the proposal.
 
-[Read “The Curve Ball” proposal](https://docs.google.com/document/d/1kchObqhfrTL4LS7mgBlVXrFQ-w6aDSEif1B3sZ6GvAs/edit) *(Permission required)*
+[Read “The Curve Ball” proposal](https://docs.google.com/document/d/1kchObqhfrTL4LS7mgBlVXrFQ-w6aDSEif1B3sZ6GvAs/edit)
 
 ### What happens after launch?
 
@@ -80,4 +80,4 @@ I earned **98%**. Not bad for a guy who had no idea what he was doing!
 
 But the word on that certificate that means the most to me is still _completed_. In my first assignment, I had to write about how hard it was for me to follow through. Six weeks later, I'd kept a promise to myself.
 
-[Back to Certifications](../README.md)
+[Back to Professional Development](../README.md)
